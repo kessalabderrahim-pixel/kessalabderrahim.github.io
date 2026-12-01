@@ -186,15 +186,6 @@ h3 { font-size: 1rem; line-height: 1.3; }
 }
 
 
-
-.demoreel {
-border-radius: 20px;
-margin-top: 50px;
-height: auto;
-width: 1170px;
-
-}
-
 #Case-studies {
     text-align: center;
     margin-top:30px;
@@ -804,13 +795,9 @@ footer p {
     }
     .hero-portrait {
         justify-self: center;
-        max-inline-size: 420px;
+        max-inline-size: min(420px, 100%);
     }
-    .demoreel {
-        justify-self: center;
-        max-inline-size: 800px;
-        
-    }
+
     .hero-text {
         padding-block: 40px 0;
     }
@@ -833,15 +820,11 @@ footer p {
         flex-direction: column;
         gap: 10px;
     }
-    
-    .demoreel {
-        justify-self: center;
-        max-inline-size:430px;
-        
-    }
 
     .primary-navigation ul {
         gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
     .Brand-slide {
         flex-direction: column;
